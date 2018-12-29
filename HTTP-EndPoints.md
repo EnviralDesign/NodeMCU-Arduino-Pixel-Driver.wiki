@@ -69,4 +69,4 @@ Here's an example of what it would return.
 `warmup_color` no value can be greater than 255
   
 ### 192.168.1.xxx/play
-- POST: When the endpoint receives a POST command at this address it's expecting a command structured one of several ways. This can trigger a simple hue shift, or a sprite effect to play.
+- POST: When the endpoint receives a [POST Command](https://github.com/EnviralDesign/NodeMCU-Arduino-Pixel-Driver/wiki/Pixel-Command-Protocol) at this address it's expecting a command structured one of several ways. This can trigger a simple hue shift, or a sprite effect to play.
