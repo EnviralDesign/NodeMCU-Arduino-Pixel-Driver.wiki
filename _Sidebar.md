@@ -13,6 +13,11 @@
 - [Pixel Commands (POST)]
 - [HTTP EndPoints]
 
+### Protocol Description:
+- [Poll/PollReply]
+
+[Poll/PollReply]: <https://github.com/EnviralDesign/NodeMCU-Arduino-Pixel-Driver/wiki/PxlNode-Protocol-Structure>
+
 [HTTP EndPoints]: <https://github.com/EnviralDesign/NodeMCU-Arduino-Pixel-Driver/wiki/HTTP-EndPoints>
 
 [Pixel Commands (POST)]: <https://github.com/EnviralDesign/NodeMCU-Arduino-Pixel-Driver/wiki/Pixel-Command-Protocol>
