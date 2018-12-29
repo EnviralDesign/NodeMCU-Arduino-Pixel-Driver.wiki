@@ -11,6 +11,9 @@
 - [Polling (UDP)]
 - [Streaming Pixel Data (UDP)]
 - [Pixel Commands (POST)]
+- [HTTP EndPoints]
+
+[HTTP EndPoints]: <https://github.com/EnviralDesign/NodeMCU-Arduino-Pixel-Driver/wiki/HTTP-EndPoints>
 
 [Pixel Commands (POST)]: <https://github.com/EnviralDesign/NodeMCU-Arduino-Pixel-Driver/wiki/Pixel-Command-Protocol>
 [Polling (UDP)]: <https://github.com/EnviralDesign/NodeMCU-Arduino-Pixel-Driver/wiki/Polling-(UDP)>
