@@ -7,6 +7,10 @@
 - [Programming your Board]
 - [Connect to WiFi]
 
+### Communication:
+- [Streaming Pixel Data (UDP)]
+
+[Streaming Pixel Data (UDP)]: <https://github.com/EnviralDesign/NodeMCU-Arduino-Pixel-Driver/wiki/UDP-Pixel-Streaming-protocol>
 
 [Home]: <https://github.com/EnviralDesign/NodeMCU-Arduino-Pixel-Driver/wiki>
 
