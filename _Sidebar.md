@@ -10,9 +10,9 @@
 ### Communication:
 - [Polling (UDP)]
 - [Streaming Pixel Data (UDP)]
-- [Pixel Commands (HTTP: POST)]
+- [Pixel Commands (POST)]
 
-[Pixel Commands (HTTP: POST)]: <https://github.com/EnviralDesign/NodeMCU-Arduino-Pixel-Driver/wiki/Pixel-Command-Protocol>
+[Pixel Commands (POST)]: <https://github.com/EnviralDesign/NodeMCU-Arduino-Pixel-Driver/wiki/Pixel-Command-Protocol>
 [Polling (UDP)]: <https://github.com/EnviralDesign/NodeMCU-Arduino-Pixel-Driver/wiki/Polling-(UDP)>
 [Streaming Pixel Data (UDP)]: <https://github.com/EnviralDesign/NodeMCU-Arduino-Pixel-Driver/wiki/UDP-Pixel-Streaming-protocol>
 
