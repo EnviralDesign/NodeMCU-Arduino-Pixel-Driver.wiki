@@ -5,9 +5,12 @@
 - [TouchDesigner Setup]
 - [Wiring your Leds]
 - [Programming your Board]
+- [Connect to WiFi]
 
 
 [Home]: <https://github.com/EnviralDesign/NodeMCU-Arduino-Pixel-Driver/wiki>
+
+[Connect to WiFi]: <https://github.com/EnviralDesign/NodeMCU-Arduino-Pixel-Driver/wiki/Connect-to-a-WiFi-Network>
 [Arduino IDE Setup]: <https://github.com/EnviralDesign/NodeMCU-Arduino-Pixel-Driver/wiki/LED-Wiring>
 [Wiring your Leds]: <https://github.com/EnviralDesign/NodeMCU-Arduino-Pixel-Driver/wiki/LED-Wiring>
 [TouchDesigner Setup]: <https://github.com/EnviralDesign/NodeMCU-Arduino-Pixel-Driver/wiki/TouchDesigner-Setup>
