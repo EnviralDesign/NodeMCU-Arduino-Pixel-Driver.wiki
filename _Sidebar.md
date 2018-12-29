@@ -8,8 +8,10 @@
 - [Connect to WiFi]
 
 ### Communication:
+- [Polling (UDP)]
 - [Streaming Pixel Data (UDP)]
 
+[Polling (UDP)]: <https://github.com/EnviralDesign/NodeMCU-Arduino-Pixel-Driver/wiki/Polling-(UDP)>
 [Streaming Pixel Data (UDP)]: <https://github.com/EnviralDesign/NodeMCU-Arduino-Pixel-Driver/wiki/UDP-Pixel-Streaming-protocol>
 
 [Home]: <https://github.com/EnviralDesign/NodeMCU-Arduino-Pixel-Driver/wiki>
