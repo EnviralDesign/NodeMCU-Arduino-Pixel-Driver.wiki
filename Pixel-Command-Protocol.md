@@ -1,5 +1,8 @@
 ### Controlling the PxlNode's LEDS via commands:
 
+If you already have TouchDesigner installed, you can see the python examples of many of the command examples setup here:
+**TouchDesigner\Command\scanning_and_commands_SIMPLE.toe**
+
 In many scenarios, you'll want to interact with the lights via commands. This would operate in very much the same way one would operate a Phillips Hue type product. This is great if want a higher level, light weight command structure that won't tax the network as much.
 
 Command message's are structured like this:
