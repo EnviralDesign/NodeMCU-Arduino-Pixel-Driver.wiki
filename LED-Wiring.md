@@ -9,7 +9,8 @@ Generally it's best practice to use a high speed level shifter when driving 5v l
 I've had hit or miss performance with breadboards, so if you're staying with 3.3v be sure all connections between wires and joints are as solid as possible.
 
 ### ESP32:
-[TODO]
+
+![alt tag](https://cdn.instructables.com/FOL/YWLI/JEOILQ5U/FOLYWLIJEOILQ5U.LARGE.jpg)
 
 ### Teeensy 3.2:
 [TODO]
