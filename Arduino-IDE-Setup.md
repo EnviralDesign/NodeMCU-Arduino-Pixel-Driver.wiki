@@ -1,10 +1,11 @@
 ### IDE:
 
 1. Install Arduino IDE 1.8.3 or later.
-2. Go to boards manager, and install **esp8266** version **2.3.0** by *ESP8266 Community*
-3. When a nodeMCU is plugged in the computer should recognize it in device manager as a serial device on **COM 3**
-4. You'll want to install some libraries. ultimately these will need to be included in your file:
-
+2. Go to File -> Preferences and add `http://arduino.esp8266.com/stable/package_esp8266com_index.json` to the Additional Boards Manager URLs
+3. Go to boards manager, and install **esp8266** version **2.4.2** by *ESP8266 Community*
+4. When a nodeMCU is plugged in the computer should recognize it in device manager as a serial device on **COM [NUM]** for windows.
+5. You'll want to install some libraries. ultimately these will need to be included in your file:
+6. Go to Sketch -> Include Library -> Manage Libraries
 [TODO get actual names libraries as they appear in library manager]
 ```
 #include <ArduinoJson.h>
