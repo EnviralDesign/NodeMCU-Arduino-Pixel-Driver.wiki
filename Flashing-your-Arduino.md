@@ -1,10 +1,8 @@
 ### Programming the ESP8266:
 The two main basic steps to flasing the Esp8266 are:
-1. Compile/upload arduino code.
-2. Upload Sketch Data via tools menu.
+1. Compile/upload arduino code by selecting the right board, COM port, and clicking `upload` (looks like a right arrow).
 
-[TODO] Document the process of programming manually through the arduino IDE. 
-Assumes everything was setup correctly from the previous wiki page about setting up the IDE.
+2. Flash the data directory by opening the sketch and selecting Tools -> Sketch Data Upload for your board. Make sure the Serial Monitor is not in use for the selected COM port.
 
 [TODO] Document Easy Installer process.
 This will require less work from user and they simply can download the flasher utility and run the .bat file.
