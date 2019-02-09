@@ -1,4 +1,4 @@
-### Programming the ESP8266:
+### Programming the ESP8266 or ESP32:
 The two main basic steps to flasing the Esp8266 are:
 1. Compile/upload arduino code by selecting the right board, COM port, and clicking `upload` (looks like a right arrow).
 
