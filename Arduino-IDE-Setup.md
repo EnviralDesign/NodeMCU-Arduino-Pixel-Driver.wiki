@@ -1,12 +1,16 @@
 ### IDE:
 
 1. Install Arduino IDE 1.8.3 or later.
-2. Go to File -> Preferences and add `http://arduino.esp8266.com/stable/package_esp8266com_index.json` and `https://github.com/espressif/arduino-esp32/releases/download/1.0.1/package_esp32_index.json` to the Additional Boards Manager URLs
-3. Go to Tools -> Board -> Boards Manager, and install **esp8266** version **2.4.2** by *ESP8266 Community* and **esp32** version **1.0.1** by *Espressif Systems*
+2. Go to File -> Preferences and add the following to the Additional Boards Manager URLs:
+    * ESP8266: `http://arduino.esp8266.com/stable/package_esp8266com_index.json`
+    * ESP32: `https://github.com/espressif/arduino-esp32/releases/download/1.0.1/package_esp32_index.json`
+3. Go to Tools -> Board -> Boards Manager, and install your board(s):
+    * **esp8266** version **2.4.2** by *ESP8266 Community*
+    * **esp32** version **1.0.1** by *Espressif Systems*
 4. When a nodeMCU is plugged in the computer should recognize it in device manager as a serial device on **COM [NUM]** for windows.
 5. You'll want to install some libraries. Ultimately, these will need to be included in your file. Go to Tools -> Manage Libraries and install the following:
 
-    * ArudinoJson: Version 5.13.4
+    * ArduinoJson: Version 5.13.4
     * DoubleResetDetector: Version 1.0.2
     * NeoPixelBus by Makuna: Version 2.4.1
 
