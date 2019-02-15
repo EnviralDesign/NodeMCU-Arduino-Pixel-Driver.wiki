@@ -25,4 +25,4 @@ Lastly, It's also possible to configure a PxlNode with a UDP config message. Thi
 | 201 | PollReply: Response from the device after a ping | DeviceName[64] PixelsPerStrip[2] ChunkSize[2] UdpPort[2] AmpLimitFloat[4] mAPerPixel[2] WarmUpColor[3] |
 | 202 | Config: Configures the device with the following format | DeviceName[64] PixelsPerStrip[2] ChunkSize[2] UdpPort[2] AmpLimitFloat[4] mAPerPixel[2] WarmUpColor[3] |
 
-[Post Config wiki page]: <https://github.com/EnviralDesign/NodeMCU-Arduino-Pixel-Driver/wiki/HTTP-EndPoints>
+[Post Config wiki page]: <https://github.com/EnviralDesign/NodeMCU-Arduino-Pixel-Driver/wiki/HTTP-EndPoints#1921681xxxmcu_json>
