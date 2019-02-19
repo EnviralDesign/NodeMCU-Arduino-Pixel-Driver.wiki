@@ -14,3 +14,5 @@ If you are new to Touch, no worries the examples are built so that as soon as yo
 
 [Derivative.ca]: <http://www.derivative.ca/Login/RegisterForm.asp>
 [Download the installer]: <https://www.derivative.ca/088/Downloads/>
+
+Finish TD Setup Guide - TODO.
