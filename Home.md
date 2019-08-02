@@ -4,8 +4,8 @@ Welcome to the PxlNode Wiki. Here you'll find deeper information about how to us
 
 Plans right now are to support the following Arduino based boards:
 * Esp8266 / NodeMCU (Stable)
-* Esp32 / NodeMCU (in development)
-* Teensy 3.2 (in development)
+* Esp32 / NodeMCU (Stable)
+* Teensy 3.2 (Stable)
 
 ### Working Examples:
 
@@ -28,6 +28,8 @@ https://www.youtube.com/watch?v=akc9gpH_Zqw
 
 ### Website:
 https://www.enviral-design.com
+https://www.geopix.io
+
 
 
 
