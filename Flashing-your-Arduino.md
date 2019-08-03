@@ -1,4 +1,7 @@
 ### Programming the ESP8266 or ESP32:
+
+If you are planning to make changes or want greater control over the code, you'll need to setup the arduino IDE first. To do so follow the steps in 
+
 The two main basic steps to flasing the Esp8266 are:
 1. Compile/upload arduino code by selecting the right board, COM port, and clicking `upload` (looks like a right arrow).
 
