@@ -13,6 +13,3 @@ I've had hit or miss performance with breadboards, so if you're staying with 3.3
 The ESP 32 can drive pixels from any pin below 32. In the example, we use pin 21
 
 ![alt tag](https://cdn.instructables.com/FOL/YWLI/JEOILQ5U/FOLYWLIJEOILQ5U.LARGE.jpg)
-
-### Teeensy 3.2:
-[TODO]
