@@ -18,7 +18,22 @@
   * #### Protocol Description:
     * [Poll/PollReply]
 
+
+
 * #### SERIAL ( Teensy 3.2/3.6 )
+
+  * #### Setup:
+    * [Arduino IDE Setup TODO]
+    * [TouchDesigner Setup TODO]
+    * [Wiring your Leds TODO]
+    * [Programming your Board TODO]
+
+  * #### Communication:
+    * [Polling/Config TODO]
+    * [Streaming Pixel Data TODO]
+
+  * #### Protocol Description:
+    * [Poll/PollReply TODO]
 
 
 
