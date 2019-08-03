@@ -1,14 +1,12 @@
-### Programming the ESP8266 or ESP32:
+### Programming the ESP8266 or ESP32 through the IDE:
 
-If you are planning to make changes or want greater control over the code, you'll need to setup the arduino IDE first. To do so follow the steps in 
+You'll need to follow the steps [here](https://github.com/EnviralDesign/NodeMCU-Arduino-Pixel-Driver/wiki/Arduino-IDE-setup-for-Esp-8266-and-32) first before you can flash through the arduino IDE.
 
-The two main basic steps to flasing the Esp8266 are:
+The two main basic steps to flasing the Esp8266/32 are:
 1. Compile/upload arduino code by selecting the right board, COM port, and clicking `upload` (looks like a right arrow).
 
 2. Flash the data directory by opening the sketch and selecting Tools -> Sketch Data Upload for your board. Make sure the Serial Monitor is not in use for the selected COM port.
 
-[TODO] Document Easy Installer process.
-This will require less work from user and they simply can download the flasher utility and run the .bat file.
-This assumes they already have installed the arduino IDE, and the esp8266 board profile as this installs some other necessary things.
+### Programming the ESP8266 or ESP32 through the easy flasher:
 
-[TODO] figure out what the board manager installs, so we can package it all up and remove need for arduino IDE all together?
+[TODO]
