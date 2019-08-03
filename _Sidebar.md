@@ -2,7 +2,7 @@
 
 + UDP ( Esp8266 / Esp32 )
   * Setup:
-    * [Arduino IDE Setup]
+    * [Arduino IDE Setup](https://github.com/EnviralDesign/NodeMCU-Arduino-Pixel-Driver/wiki/Arduino-IDE-setup-for-Esp-8266-and-32)
     * [TouchDesigner Setup]
     * [Wiring your Leds]
     * [Programming your Board]
