@@ -1,4 +1,6 @@
-### IDE:
+### IDE setup
+
+NOTE: If you do not want to change or modify the code, or would just prefer a less complicated way to flash your device, you can skip this and go straight to [this page](https://github.com/EnviralDesign/NodeMCU-Arduino-Pixel-Driver/wiki/Flashing-your-Arduino) to download the simple flasher.
 
 1. Install Arduino IDE 1.8.3 or later.
 2. Go to File -> Preferences and add the following to the Additional Boards Manager URLs:
