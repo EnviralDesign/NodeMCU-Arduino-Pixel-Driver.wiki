@@ -31,7 +31,7 @@ https://www.youtube.com/watch?v=c9nZ8aAHsXQ
 https://www.youtube.com/watch?v=akc9gpH_Zqw
 
 * Up to date R&D Q/A:
-  * https://docs.google.com/document/d/15fohtsI8zHB3XPj2QLFtR6nHrb2y4t7B38Z7AyHkmPo/edit?usp=sharing
+https://docs.google.com/document/d/15fohtsI8zHB3XPj2QLFtR6nHrb2y4t7B38Z7AyHkmPo/edit?usp=sharing
 
 
 ### Website:
