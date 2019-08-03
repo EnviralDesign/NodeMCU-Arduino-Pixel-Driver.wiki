@@ -1,19 +1,23 @@
 [Home]
 
 * #### UDP ( Esp8266 / Esp32 )
+
   * #### Setup:
     * [Arduino IDE Setup]
     * [TouchDesigner Setup]
     * [Wiring your Leds]
     * [Programming your Board]
     * [Connect to WiFi]
+
   * #### Communication:
     * [Polling/Config]
     * [Streaming Pixel Data]
     * [Pixel Commands]
     * [HTTP EndPoints]
+
   * #### Protocol Description:
     * [Poll/PollReply]
+
 * #### SERIAL ( TODO )
 
 
