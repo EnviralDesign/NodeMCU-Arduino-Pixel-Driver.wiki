@@ -1,28 +1,35 @@
 [Home]
 
-### Setup:
-- [Arduino IDE Setup]
-- [TouchDesigner Setup]
-- [Wiring your Leds]
-- [Programming your Board]
-- [Connect to WiFi]
+* ### UDP ( Esp8266 / Esp32 )
+  * #### Setup:
+    * [Arduino IDE Setup]
+    * [TouchDesigner Setup]
+    * [Wiring your Leds]
+    * [Programming your Board]
+    * [Connect to WiFi]
 
-### Communication:
-- [Polling/Config (UDP)]
-- [Streaming Pixel Data (UDP)]
-- [Pixel Commands (POST)]
-- [HTTP EndPoints]
+  * #### Communication:
+    * [Polling/Config]
+    * [Streaming Pixel Data]
+    * [Pixel Commands]
+    * [HTTP EndPoints]
 
-### Protocol Description:
-- [Poll/PollReply]
+  * #### Protocol Description:
+    * [Poll/PollReply]
+
+
+
+
+
+
 
 [Poll/PollReply]: <https://github.com/EnviralDesign/NodeMCU-Arduino-Pixel-Driver/wiki/PxlNode-Protocol-Structure>
 
 [HTTP EndPoints]: <https://github.com/EnviralDesign/NodeMCU-Arduino-Pixel-Driver/wiki/HTTP-EndPoints>
 
-[Pixel Commands (POST)]: <https://github.com/EnviralDesign/NodeMCU-Arduino-Pixel-Driver/wiki/Pixel-Command-Protocol>
-[Polling/Config (UDP)]: <https://github.com/EnviralDesign/NodeMCU-Arduino-Pixel-Driver/wiki/Polling-and-Config-(UDP)>
-[Streaming Pixel Data (UDP)]: <https://github.com/EnviralDesign/NodeMCU-Arduino-Pixel-Driver/wiki/UDP-Pixel-Streaming-protocol>
+[Pixel Commands]: <https://github.com/EnviralDesign/NodeMCU-Arduino-Pixel-Driver/wiki/Pixel-Command-Protocol>
+[Polling/Config]: <https://github.com/EnviralDesign/NodeMCU-Arduino-Pixel-Driver/wiki/Polling-and-Config-(UDP)>
+[Streaming Pixel Data]: <https://github.com/EnviralDesign/NodeMCU-Arduino-Pixel-Driver/wiki/UDP-Pixel-Streaming-protocol>
 
 [Home]: <https://github.com/EnviralDesign/NodeMCU-Arduino-Pixel-Driver/wiki>
 
