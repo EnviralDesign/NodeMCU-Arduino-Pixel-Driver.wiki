@@ -18,7 +18,7 @@
   * #### Protocol Description:
     * [Poll/PollReply]
 
-* #### SERIAL ( TODO )
+* #### SERIAL ( Teensy 3.2/3.6 )
 
 
 
