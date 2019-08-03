@@ -7,15 +7,14 @@
     * [Wiring your Leds]
     * [Programming your Board]
     * [Connect to WiFi]
-
   * #### Communication:
     * [Polling/Config]
     * [Streaming Pixel Data]
     * [Pixel Commands]
     * [HTTP EndPoints]
-
   * #### Protocol Description:
     * [Poll/PollReply]
+* #### SERIAL ( TODO )
 
 
 
