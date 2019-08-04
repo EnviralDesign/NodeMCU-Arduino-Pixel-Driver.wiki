@@ -28,7 +28,7 @@
     * [Programming your Board](https://github.com/EnviralDesign/NodeMCU-Arduino-Pixel-Driver/wiki/Programming-your-Teensy-board)
 
   * Communication:
-    * [Polling/Config TODO]
+    * [Polling/Config](https://github.com/EnviralDesign/NodeMCU-Arduino-Pixel-Driver/wiki/Teensy-Polling---Config)
     * [Streaming Pixel Data TODO]
 
   * Protocol Description:
