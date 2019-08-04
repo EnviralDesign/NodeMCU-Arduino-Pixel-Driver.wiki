@@ -29,7 +29,7 @@
 
   * Communication:
     * [Polling/Config](https://github.com/EnviralDesign/NodeMCU-Arduino-Pixel-Driver/wiki/Teensy-Polling---Config)
-    * [Streaming Pixel Data TODO]
+    * [Streaming Pixel Data](https://github.com/EnviralDesign/NodeMCU-Arduino-Pixel-Driver/wiki/Teensy-Streaming-Pixel-Data)
 
   * Protocol Description:
     * [Poll/PollReply TODO]
