@@ -24,7 +24,7 @@
   * Setup:
     * [Arduino IDE Setup](https://github.com/EnviralDesign/NodeMCU-Arduino-Pixel-Driver/wiki/Arduino-IDE-setup-for-Teensy-3.2-3.6)
     * [TouchDesigner Setup](https://github.com/EnviralDesign/NodeMCU-Arduino-Pixel-Driver/wiki/TouchDesigner-Setup)
-    * [Wiring your Leds TODO]
+    * [Wiring your Leds](https://github.com/EnviralDesign/NodeMCU-Arduino-Pixel-Driver/wiki/Teensy-LED-Wiring)
     * [Programming your Board TODO]
 
   * Communication:
