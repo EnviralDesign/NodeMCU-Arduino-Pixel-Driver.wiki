@@ -23,7 +23,7 @@ Data going out to the PxlNode is generally broken into two parts.
 Unlike the UDP version of PxlNode, the Teensy header is only 1 byte.
 
 For streaming, there are two different OP Codes we need to know. The Chunk ID [0-99] and the UpdateFrame [100]
-(A full breakdown of the messaging structure can be found here[TODO])
+(A full breakdown of the messaging structure can be found [here](https://github.com/EnviralDesign/NodeMCU-Arduino-Pixel-Driver/wiki/Teensy-PxlNode-Poll---Reply-Structure))
 
 So, if you are addressing 100 leds, and your chunk size is set to 25, then you would need to send 4 serial packets (chunks) filling in each of those 4 segments of leds.
 
