@@ -1,5 +1,5 @@
 If you already have TouchDesigner installed, you can see the python examples of many of the command examples setup here:
-**TouchDesigner\Command\scanning_and_commands_SIMPLE.toe**
+**TouchDesigner\UDP\PXLNODE_UDP_commands.toe**
 
 The PxlNode device will respond to udp packets with bytes in this format (OPCODE of 200 == Poll) :
 
