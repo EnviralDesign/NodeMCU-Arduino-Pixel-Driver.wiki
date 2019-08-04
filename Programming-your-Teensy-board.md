@@ -1,20 +1,23 @@
-### Programming the ESP8266 or ESP32 through the Arduino IDE:
+### Programming the Teensy 3.2 / 3.6 through the Arduino IDE:
 
-You'll need to follow the steps [here](https://github.com/EnviralDesign/NodeMCU-Arduino-Pixel-Driver/wiki/Arduino-IDE-setup-for-Esp-8266-and-32) first before you can flash through the arduino IDE.
+You'll need to follow the steps [here](https://github.com/EnviralDesign/NodeMCU-Arduino-Pixel-Driver/wiki/Arduino-IDE-setup-for-Teensy-3.2-3.6) first before you can flash through the arduino IDE.
 
-The two main basic steps to flasing the Esp8266/32 are:
-1. Compile/upload arduino code by selecting the right board, COM port, and clicking `upload` (looks like a right arrow).
+Once the IDE is setup, flashing the teensy is very straight forwards:
 
-2. Flash the data directory by opening the sketch and selecting Tools -> Sketch Data Upload for your board. Make sure the Serial Monitor is not in use for the selected COM port.
+1. Choose the com port your teensy is on from the IDE menus.
 
-### Programming the ESP8266 or ESP32 through the EZ flasher:
+2. Click upload.
 
-1) You'll need to install the [usb drivers](https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers) for the nodeMCU boards (esp8266/32) before windows will recognize them as COM ports. You can check the device manager under the section PORTS (COM & LPT) to verify that something appears when you plug in a nodeMCU board.
+### Programming the Teensy 3.2 / 3.6 through the EZ flasher:
 
-2) Next, download the [EZ_FLASH_NodeMCU.zip](http://www.enviral-design.com/downloads/EZ_FLASH_NodeMCU.zip) file and extract the folder inside to a place on your computer.
+1) You probably do not need to install any drivers for the teensy if you are running more modern Windows 10 machines, but if the teensy when plugged in does not show up in the device manager under COM ports, install arduino IDE and then [Teensyduino](https://www.pjrc.com/teensy/teensyduino.html). This should get your computer's drivers setup if they aren't already.
 
-3) Plug your NodeMCU into your computer via usb, and as mentioned in step 1 verify that it shows up in the com list of your device manager. **Make sure it is the only serial item listed under COMs**, as this script will attempt to flash the first one it finds. No harm will be done to devices that are not nodeMCU's, as a specific response is expected before flashing begins.
+2) Next, download the [EZ_FLASH_Teensy.zip] file and extract the folder inside to a place on your computer.
 
-4) Run **EZ_FLASH_NodeMCU.exe**, the terminal window should come up and stay up for half a minute or so, as the program flashes the nodeMCU.
+3) Plug your Teensy into your computer via usb, and as mentioned in step 1 verify that it shows up in the com list of your device manager. **Make sure it is the only serial item listed under COMs**, otherwise there's no guarantee the correct Teensy will be flashed.
 
-5) After programming is successful, the nodeMCU will reset, and if you have any leds attached to the correct pin, they will turn on to a warm yellow default color.
+4) Run the **teensy.exe** file, this should open a small flasher utility built for the teensy.
+
+5) Go to File -> Open Hex file, and open the file called **PxlNode_TEENSY_32_Sketch_1.0.hex** if you are programming a 3.2, or for the 3.6 locate the file called **PxlNode_TEENSY_36_Sketch_1.0.hex**.  These should all be located in the same directory.
+
+6) Now push the small white button on the teensy to manually enter program mode. The flasher should then flash the teensy, the teensy will restart, and any leds connected will fade on to the warm yellow default color.
