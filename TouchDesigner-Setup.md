@@ -1,4 +1,4 @@
-TouchDesigner is a nodebased development environment software that some of the examples in this repo use.
+TouchDesigner is a node based development environment software that some of the examples in this repo use.
 If you are new to Touch, no worries the examples are built so that as soon as you open them you can see immediately how and where to change settings to get connected to your PxlNodel.
 
 ### Installation and Setup:
