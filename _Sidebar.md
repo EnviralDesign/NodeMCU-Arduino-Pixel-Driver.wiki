@@ -4,7 +4,7 @@
   * Setup:
     * [Arduino IDE Setup](https://github.com/EnviralDesign/NodeMCU-Arduino-Pixel-Driver/wiki/Arduino-IDE-setup-for-Esp-8266-and-32)
     * [TouchDesigner Setup](https://github.com/EnviralDesign/NodeMCU-Arduino-Pixel-Driver/wiki/TouchDesigner-Setup)
-    * [Wiring your Leds](https://github.com/EnviralDesign/NodeMCU-Arduino-Pixel-Driver/wiki/LED-Wiring)
+    * [Wiring your Leds](https://github.com/EnviralDesign/NodeMCU-Arduino-Pixel-Driver/wiki/ESP-LED-Wiring)
     * [Programming your Board](https://github.com/EnviralDesign/NodeMCU-Arduino-Pixel-Driver/wiki/Flashing-your-Arduino)
     * [Connect to WiFi](https://github.com/EnviralDesign/NodeMCU-Arduino-Pixel-Driver/wiki/Connect-to-a-WiFi-Network)
 
