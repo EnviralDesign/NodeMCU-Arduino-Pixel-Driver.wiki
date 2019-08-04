@@ -12,7 +12,7 @@ Once the IDE is setup, flashing the teensy is very straight forwards:
 
 1) You probably do not need to install any drivers for the teensy if you are running more modern Windows 10 machines, but if the teensy when plugged in does not show up in the device manager under COM ports, install arduino IDE and then [Teensyduino](https://www.pjrc.com/teensy/teensyduino.html). This should get your computer's drivers setup if they aren't already.
 
-2) Next, download the [EZ_FLASH_Teensy.zip] file and extract the folder inside to a place on your computer.
+2) Next, download the [EZ_FLASH_Teensy.zip](http://www.enviral-design.com/downloads/EZ_FLASH_Teensy.zip) file and extract the folder inside to a place on your computer.
 
 3) Plug your Teensy into your computer via usb, and as mentioned in step 1 verify that it shows up in the com list of your device manager. **Make sure it is the only serial item listed under COMs**, otherwise there's no guarantee the correct Teensy will be flashed.
 
