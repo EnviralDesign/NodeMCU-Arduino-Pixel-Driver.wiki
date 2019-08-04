@@ -27,7 +27,7 @@ The header is comprised of a few pieces:
 |EnviralDesignPxlNode| OPCODE |
 
 For streaming, there are two different OP Codes we need to know. The Chunk ID [0-99] and the UpdateFrame [100]
-(A full breakdown of the messaging structure can be found here[TODO])
+(A full breakdown of the messaging structure can be found [here](https://github.com/EnviralDesign/NodeMCU-Arduino-Pixel-Driver/wiki/PxlNode-Protocol-Structure))
 
 So, if you are addressing 100 leds, and your chunk size is set to 25, then you would need to send 4 UDP packets (chunks) filling in each of those 4 segments of leds.
 
