@@ -4,7 +4,7 @@ The PxlNode's primary purpose is to drive ws2811/12/12b style RGB leds.
 This page will walk you through the TouchDesigner example included on this repo, but also how the UDP messaging protocol works so that you can send pixel data yourself from any other networked computer.
 
 ### TouchDesigner Streaming Example:
-Open up the file located here **TouchDesigner\Streaming\StreamingExample_SIMPLE.toe**
+Open up the file located here **TouchDesigner\UDP\PXLNODE_UDP_streaming.toe**
 You'll be greeted with something like this:
 ![alt tag](https://www.enviral-design.com/blog/wp-content/uploads/2018/12/streamingSIMPLE_TD.png)
 
