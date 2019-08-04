@@ -32,4 +32,4 @@
     * [Streaming Pixel Data](https://github.com/EnviralDesign/NodeMCU-Arduino-Pixel-Driver/wiki/Teensy-Streaming-Pixel-Data)
 
   * Protocol Description:
-    * [Poll/PollReply TODO]
+    * [Poll/PollReply](https://github.com/EnviralDesign/NodeMCU-Arduino-Pixel-Driver/wiki/Teensy-PxlNode-Poll---Reply-Structure)
