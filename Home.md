@@ -1,6 +1,10 @@
 ![alt tag](https://www.enviral-design.com/blog/wp-content/uploads/2017/11/cool-PxlNode.jpg)
 
-Welcome to the PxlNode Wiki. Here you'll find deeper information on how to setup, program, and use various features of the PxlNode. This page will be a higher level overview of the functionality you can expect to find generally across all devices.
+Welcome to the PxlNode Wiki. 
+
+If you're looking for the fastest way to flash your device with out setting up the arduino IDE - download the **EZ_FLASHER** for either [Teensy](https://github.com/EnviralDesign/NodeMCU-Arduino-Pixel-Driver/wiki/Programming-your-Teensy-board), or [nodeMCU](https://github.com/EnviralDesign/NodeMCU-Arduino-Pixel-Driver/wiki/Flashing-your-Arduino)
+
+Otherwise, in this wiki you'll find deeper information on how to setup, program, and use various features of the PxlNode. This page will be a higher level overview of the functionality you can expect to find generally across all devices.
 
 Generally speaking, the code in this repository breaks down into two categories based on protocol:
 - UDP
