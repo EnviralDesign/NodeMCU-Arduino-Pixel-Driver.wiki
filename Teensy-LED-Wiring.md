@@ -22,3 +22,21 @@ Future releases of the PxlNode teensy code base will feature functionality using
 The teensy 3.6 is longer than the 3.2, so it actually does not fit on the octo adapter board normally. However since the pins are backwards compatible, you can make it work by ordering taller header pins so that the teensy sticks up over the adapter board. All of these items can be ordered at PJRC.com
 
 ![alt tag](https://www.pjrc.com/store/octo28_adaptor_8.jpg)
+
+### Pin Wiring:
+All variants of the Teensy drive the pixels from the same pins, however there are different pins on different Teensys that must not be used. For convenience, here is the pin assignments if you are not using the Octows2811 adapter shield pictured above:
+
+| Teensy 3.1 / 3.2 Pin | Teensy 3.5 / 3.6 Pin |   |      Function     |
+|:----------------:|:----------------:|:-:|:-----------------:|
+|         2        |         2        |   |      Strip #1     |
+|        14        |        14        |   |      Strip #2     |
+|         7        |         7        |   |      Strip #3     |
+|         8        |         8        |   |      Strip #4     |
+|         6        |         6        |   |      Strip #5     |
+|        20        |        20        |   |      Strip #6     |
+|        21        |        21        |   |      Strip #7     |
+|         5        |         5        |   |      Strip #8     |
+|        32        |         -        |   |     Do Not Use    |
+|        25        |       29,30      |   | Do Not Use as PWM |
+
+For more info, please refer to this PJRC page on the [OCTOWS2811 library](https://www.pjrc.com/teensy/td_libs_OctoWS2811.html#addr).
